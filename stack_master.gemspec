@@ -31,7 +31,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rake'
   spec.add_development_dependency 'rspec'
   spec.add_development_dependency 'pry'
-  spec.add_development_dependency 'cucumber'
+  spec.add_development_dependency 'cucumber', '>= 4'
   spec.add_development_dependency 'aruba'
   spec.add_development_dependency 'timecop'
   spec.add_development_dependency 'ostruct'
