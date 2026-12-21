@@ -13,7 +13,7 @@ The format is based on [Keep a Changelog], and this project adheres to
 ### Added
 
 - Allow the use of [hashdiff](https://github.com/liufengyun/hashdiff)
-  major version 2 ([#405]).
+  major version 2 and later ([#405]).
 
 [Unreleased]: https://github.com/envato/stack_master/compare/v2.19.0...HEAD
 [#405]: https://github.com/envato/stack_master/pull/405
