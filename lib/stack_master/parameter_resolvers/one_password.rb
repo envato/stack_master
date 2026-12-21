@@ -31,7 +31,7 @@ module StackMaster
       end
 
       def validate_response?(item)
-        item.match(/\[LOG\].+(?<error>\(.+)$/)  do |i|
+        item.match(/\[LOG\].+(?<error>\(.+)$/) do |i|
           raise OnePasswordNotFound, "Failed to return item from 1password, #{i['error']}"
         end
         JSON.parse(item)
